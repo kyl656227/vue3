@@ -18,8 +18,13 @@ alert(`${state.form.id}님 환영합니다`);
 } 
     
 
-
-
+// 강사님 코드
+// if(state.form.id.length === 0 || !state.form.pw) {
+//         alert('아이디/비밀번호를 확인해 주세요.');
+//         return;
+//     }
+//     alert(`${state.form.id}님 환영합니다!`);
+// }
 
 </script>
 
