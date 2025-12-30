@@ -19,6 +19,7 @@
         // }
         // return '없음';
         console.log('call getMvpName');
+        // ?. (옵셔널 체이닝): "혹시 있어? 있으면 가져오고, 없으면 그냥 undefined라고 해줘."
         return state.players.find(item => item.id === state.mvpId)?.name || '없음'; //한줄
     }
     
